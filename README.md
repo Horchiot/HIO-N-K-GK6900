@@ -1,2 +1,4 @@
 # HIO-N-K-GK6900
-Featuring a core board paired with a carrier board built upon the Goke GK6900 edge AI chip, this design supports the Raspberry Pi 40‑pin pinout standard.
+HIO-N-K-GK6900-T1核心板是禾智物联开发设计的一款专门针对端侧AI市场的入门级产品。核心板基于国科微GK6900 SOC处理器开发设计，采用ARM+RISC-V双核的异核架构，兼具性能与功耗的双重优势，能轻松应对复杂的计算任务和多任务处理。是面向消费类市场、工业PLC/网关、楼宇对讲、电子价签和电梯广告显示屏市场推出的一款高性价比国产化处理器产品。
+
+在接口配置方面，它支持1路USB2.0 DRD和1路USB OTG接口；2路以太网，其中1路支持GMAC千兆以太网，以及1路百兆以太网，内置EPHY无需外挂PHY芯片；此外，还支持SDIO、PWM、UART、I2C、SPI、EDMA、CAN FD等多种外设接口，其载板还可兼容树莓派40Pin定义，可覆盖绝大多数工业外设的接入需求。
